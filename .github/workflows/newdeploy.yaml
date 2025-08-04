@@ -6,7 +6,7 @@ on:
     # paths:
     #   - 'usecase-9/**'
     #   - '.github/workflows/deploy_uc5.yml'
-    # branches: main
+    # branches: main.
 env:
   AWS_REGION: us-east-1
   EKS_REPO: 012889719104.dkr.ecr.ap-south-1.amazonaws.com/api-flask-repo
